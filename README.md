@@ -51,7 +51,7 @@ Then open a new session.
 
 ## Get started
 
-The first time, Agentzzz offers to ask you 4 questions: what you do, how much you know about programming, whether you have a brand, and what matters most to you and what you want to approve. You can also start them with `/agentzzz:start`.
+The first time, Agentzzz offers to ask you 4 questions: what you do, how much you know about programming, whether you have a brand, and what matters most to you and what you want to approve. If you are new to programming, it also asks whether you want words like repository, push, branch or issue explained. You can also start with `/agentzzz:start`.
 
 Your answers go into a profile in `~/.claude/agentzzz/profile.md`. You can see, change or delete it, or skip the questions.
 

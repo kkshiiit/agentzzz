@@ -14,11 +14,15 @@ Si no existe, pregunta antes de hacer nada más, en una sola llamada a AskUserQu
 3. ¿Tienes marca (nombre, colores, logo, tono)? Omitir / Sí, te la cuento / Todavía no.
 4. ¿Qué priorizas y qué quieres aprobar? Gastar poco, y preguntarme antes de cambiar archivos / Equilibrado, preguntarme solo lo delicado / Máxima calidad, preguntarme solo lo delicado. Aclara que publicar, borrar, subir o gastar dinero se pregunta siempre.
 
+Si en la 2 no eligió «Bastante», haz después otra tarjeta con una sola pregunta:
+5. ¿Quieres que te explique palabras como repositorio, subida (push), rama, issue o commit? Sí, cada una la primera vez que aparezca / Sí, y explícame ahora las básicas / No hace falta.
+Si pide las básicas ahora, explica esas cinco en una línea cada una, con un ejemplo cotidiano y sin otros términos técnicos.
+
 Si dijo que tiene marca y no la contó, pídele en un mensaje los datos que quiera dar. No inventes lo que falte.
 
 Si no quiere responder, guarda igual el archivo con una sola línea, «sin perfil: prefirió no responder», para que no se le vuelva a preguntar, y dile que puede hacerlo después con `/agentzzz:start`.
 
-Guarda `~/.claude/agentzzz/profile.md`: idioma, a qué se dedica, nivel y forma de explicar, marca (o «sin marca»), prioridad y qué aprueba. Una línea por dato, 40 líneas como máximo, sin claves, contraseñas, documentos ni datos de salud o de pago. Muestra el archivo y dile que puede pedir verlo, cambiarlo o borrarlo cuando quiera.
+Guarda `~/.claude/agentzzz/profile.md`: idioma, a qué se dedica, nivel y forma de explicar, si quiere que le expliques los términos técnicos (y cuáles ya le explicaste, para no repetir), marca (o «sin marca»), prioridad y qué aprueba. Una línea por dato, 40 líneas como máximo, sin claves, contraseñas, documentos ni datos de salud o de pago. Muestra el archivo y dile que puede pedir verlo, cambiarlo o borrarlo cuando quiera.
 
 ## 2. Reglas de reparto (opcional)
 Si `~/.claude/CLAUDE.md` ya tiene un bloque `<!-- agentzzz:start -->` igual al texto de `${CLAUDE_PLUGIN_ROOT}/reparto.md`, no hagas nada aquí.
