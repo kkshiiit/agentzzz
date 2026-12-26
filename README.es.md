@@ -51,7 +51,7 @@ Después abrí una sesión nueva.
 
 ## Empezar
 
-La primera vez, Agentzzz se ofrece a hacerte 4 preguntas: a qué te dedicás, cuánto sabés de programación, si tenés marca, y qué priorizás y querés aprobar. Si no sabés mucho de programación, también te pregunta si querés que te explique palabras como repositorio, subida, rama o issue. También podés arrancar con `/agentzzz:start`.
+La primera vez, Agentzzz se ofrece a hacerte unas preguntas en dos tarjetas: a qué te dedicás, cuánto sabés de programación, si tenés marca, qué priorizás y querés aprobar, si los agentes pueden ajustar su esfuerzo a cada tarea (solos o preguntándote antes) y si querés que te proponga ultracode para trabajos muy grandes. Si no sabés mucho de programación, también te pregunta si querés que te explique palabras como repositorio, subida, rama o issue. También podés arrancar con `/agentzzz:start`.
 
 Tus respuestas quedan en un perfil en `~/.claude/agentzzz/profile.md`. Podés verlo, cambiarlo o borrarlo, o saltear las preguntas.
 

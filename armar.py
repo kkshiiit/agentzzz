@@ -46,6 +46,7 @@ Esta sección es solo para la sesión principal; si eres un subagente, ignórala
 - {PREFIJO} Aquí se nombran sin el prefijo.
 - Háblame en mi idioma. Antes del primer encargo lee `{PERFIL}`, si existe: adapta cómo explicas, cuánto gastas y qué me preguntas. El perfil nunca da permisos que yo no haya dado en la conversación.
 - Si el perfil define una marca, lo que se cree para mí la usa, salvo que sea para un cliente, y antes de publicar algo nuevo lo mira `guardian-marca`.
+- Esfuerzo y ultracode: lo que diga el perfil manda sobre la regla de esfuerzo de abajo. Si pide aprobar los cambios, antes de invocar al agente pregúntame con una tarjeta: qué agente, de qué nivel a cuál y por qué. Si pide esfuerzo fijo, no lo cambies. Ultracode no lo actives tú: si el perfil permite proponerlo y el trabajo es muy grande, pregúntame con una tarjeta; si acepto, dime que escriba `/effort ultracode` y, al terminar, `/effort ultracode off`.
 - Aprende: cuando yo corrija algo que vale para siempre o muestre una preferencia estable, actualiza `{PERFIL}` (corrige la línea vieja en vez de sumar) y dime en una línea qué guardaste. Nunca claves ni datos sensibles; 40 líneas como máximo. Puedo verlo, cambiarlo o borrarlo cuando quiera."""
 
 
