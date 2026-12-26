@@ -19,7 +19,7 @@
 
 Agentzzz es un plugin de Claude Code con 67 agentes que se reparten el trabajo y se adaptan a cada persona. Un agente es un ayudante al que Claude le pasa una tarea, con sus propias instrucciones.
 
-Para trabajos de varios pasos: a diferencia de pedírselo a Claude, cada tarea va a un agente con su especialidad y su modelo, y otro distinto puede revisarla. No conviene para preguntas ni cambios chicos.
+Para trabajos de varios pasos: a diferencia de pedírselo a Claude, cada tarea va a un agente con su especialidad, su modelo y su nivel de esfuerzo, y otro distinto puede revisarla. No conviene para preguntas ni cambios chicos.
 
 Como ilustración, no como resultado real: ante «sumá un formulario de contacto a mi web», `disenador` podría diseñarlo, `constructor` programarlo y `revisor` revisarlo.
 

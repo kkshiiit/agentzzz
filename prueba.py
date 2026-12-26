@@ -10,7 +10,7 @@ import armar
 CAMPOS = {"name", "description", "model", "effort", "maxTurns", "autoCompactWindow", "tools",
           "disallowedTools", "skills", "memory", "background", "omitClaudeMd", "isolation", "color"}
 # Palabras entre comillas invertidas que no son agentes.
-NO_AGENTES = {"ayuda", "comprobada", "description", "gasto", "gh", "git", "hecha", "pendiente", "trabada"}
+NO_AGENTES = {"ayuda", "comprobada", "description", "effort", "gasto", "gh", "git", "hecha", "high", "low", "max", "pendiente", "trabada", "xhigh"}
 
 errores = []
 
