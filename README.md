@@ -51,10 +51,10 @@ Then open a new session.
 
 ### In Claude chat or Claude Duet: Agentzzz Lite
 
-The 67 agents only work in Claude Code. For chat there is **Agentzzz Lite**: a single Claude that switches between 20 roles, one at a time. It cannot run several agents at once or give each task its own model.
+The 67 agents only work in Claude Code. For chat there is **[Agentzzz Lite](https://github.com/kkshiiit/Agentzzz-Lite)**: a single Claude that switches between 20 roles, one at a time. It cannot run several agents at once or give each task its own model.
 
 1. Open [your Claude plugins](https://claude.ai/customize/plugins) and select **Add > Add marketplace**.
-2. Enter `kkshiiit/agentzzz` and pick **Agentzzz Lite**.
+2. Enter `kkshiiit/Agentzzz-Lite` and pick **Agentzzz Lite**.
 3. In a conversation, say "use Agentzzz" and what you need.
 
 It needs file creation turned on in **Settings > Capabilities**. It is new: not yet tested in Claude chat or Claude Duet.

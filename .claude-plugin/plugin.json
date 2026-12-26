@@ -1,6 +1,6 @@
 {
   "name": "agentzzz",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "A team of agents that asks who you are first and adapts to the way you work. Answers in your language.",
   "author": { "name": "Shitakoi" },
   "repository": "https://github.com/kkshiiit/agentzzz",

@@ -50,7 +50,7 @@ Termina con un ejemplo de `/agentzzz:team` relacionado con lo que hace.
 Al final, dale estos pasos para que los haga la persona. No abras el enlace ni instales nada por ella. Antes debe tener activada en claude.ai la opción de crear y editar archivos (Settings > Capabilities).
 1. En el navegador, abre https://claude.ai/customize/plugins con la misma cuenta.
 2. Add > Add marketplace.
-3. Escribe `kkshiiit/agentzzz`.
-4. Elige **Agentzzz Lite**, no Agentzzz.
+3. Escribe `kkshiiit/Agentzzz-Lite`.
+4. Elige **Agentzzz Lite**.
 
 Avisa que allí es un solo Claude cambiando de papel, no un equipo, que en Claude Duet todavía no se probó, y que lo agregado a la cuenta puede aparecer también en Claude Code: ahí sobra y se puede apagar.

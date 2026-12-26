@@ -51,10 +51,10 @@ Después abrí una sesión nueva.
 
 ### En el chat de Claude o en Claude Duet: Agentzzz Lite
 
-Los 67 agentes solo funcionan en Claude Code. Para el chat está **Agentzzz Lite**: un solo Claude que va cambiando entre 20 papeles, de a uno. No puede usar varios agentes a la vez ni darle a cada tarea su propio modelo.
+Los 67 agentes solo funcionan en Claude Code. Para el chat está **[Agentzzz Lite](https://github.com/kkshiiit/Agentzzz-Lite)**: un solo Claude que va cambiando entre 20 papeles, de a uno. No puede usar varios agentes a la vez ni darle a cada tarea su propio modelo.
 
 1. Abrí [tus plugins de Claude](https://claude.ai/customize/plugins) y elegí **Add > Add marketplace**.
-2. Poné `kkshiiit/agentzzz` y elegí **Agentzzz Lite**.
+2. Poné `kkshiiit/Agentzzz-Lite` y elegí **Agentzzz Lite**.
 3. En una conversación, decí «usá Agentzzz» y lo que necesitás.
 
 Necesita tener activada la creación de archivos en **Settings > Capabilities**. Es nuevo: todavía no se probó en el chat de Claude ni en Claude Duet.
