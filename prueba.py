@@ -60,9 +60,9 @@ for ruta, texto in archivos.items():
         continue
     for linea in texto.splitlines():
         if not linea.startswith("Skill"):  # las líneas «Skill…» nombran skills, no agentes
-            for citado in re.findall(r"`([a-z]+(?:-[a-z]+)*)`", linea):
+            for citado in re.findall(r"`([a-z]+(?:-[a-z0-9]+)*)`", linea):
                 comprobar(citado in nombres or citado in NO_AGENTES, f"{ruta}: cita un agente que no existe: {citado}")
-    for citado in re.findall(r"agentzzz:([a-z][a-z-]*)(?!-->)", texto):
+    for citado in re.findall(r"agentzzz:([a-z][a-z0-9-]*)(?!-->)", texto):
         if not f"<!-- agentzzz:{citado} -->" in texto:
             comprobar(citado in nombres or citado in {"start", "team"}, f"{ruta}: agentzzz:{citado} no existe")
 

@@ -17,7 +17,7 @@
 
 ---
 
-Agentzzz is a Claude Code plugin with 67 agents that split the work among themselves and adapt to each person. An agent is a helper Claude hands one job to, with its own instructions.
+Agentzzz is a Claude Code plugin with 69 agents that split the work among themselves and adapt to each person. An agent is a helper Claude hands one job to, with its own instructions.
 
 For jobs with several steps: unlike asking Claude directly, each task goes to an agent with its own specialty, model and effort level, and a different one can review it. Not worth it for questions and small changes.
 
@@ -51,7 +51,7 @@ Then open a new session.
 
 ### In Claude chat or Claude Duet: Agentzzz Lite
 
-The 67 agents only work in Claude Code. For chat there is **[Agentzzz Lite](https://github.com/kkshiiit/Agentzzz-Lite)**: a single Claude that switches between 20 roles, one at a time. It cannot run several agents at once or give each task its own model.
+The 69 agents only work in Claude Code. For chat there is **[Agentzzz Lite](https://github.com/kkshiiit/Agentzzz-Lite)**: a single Claude that switches between 20 roles, one at a time. It cannot run several agents at once or give each task its own model.
 
 1. Open [your Claude plugins](https://claude.ai/customize/plugins) and select **Add > Add marketplace**.
 2. Enter `kkshiiit/Agentzzz-Lite` and pick **Agentzzz Lite**.
@@ -91,11 +91,11 @@ If you accepted the rules in your `CLAUDE.md`, just ask in plain words.
 Agent names are in Spanish.
 
 <details>
-<summary>All 67 agents</summary>
+<summary>All 69 agents</summary>
 
 **Leads (2):** `capataz`, `jefe`
 
-**Doers (29):** `analista`, `arquitecto`, `automatizador`, `ayudante`, `comunidad`, `constructor`, `creador-juegos`, `depurador`, `difusor`, `disenador`, `documentador`, `editor`, `entrenador`, `explorador`, `github`, `historiador`, `operaciones`, `ordenador`, `posicionador`, `probador`, `producto`, `publicador`, `revisor`, `seguridad`, `sonidista`, `soporte`, `traductor`, `vago`, `vocero`
+**Doers (31):** `analista`, `animador-3d`, `arquitecto`, `automatizador`, `ayudante`, `comunidad`, `constructor`, `creador-juegos`, `depurador`, `difusor`, `disenador`, `documentador`, `editor`, `entrenador`, `explorador`, `github`, `guionista`, `historiador`, `operaciones`, `ordenador`, `posicionador`, `probador`, `producto`, `publicador`, `revisor`, `seguridad`, `sonidista`, `soporte`, `traductor`, `vago`, `vocero`
 
 **Opinion-only (33):** `abogado-diablo`, `abuelo`, `cazatendencias`, `chismoso`, `coleccionista`, `creativo`, `desconfiado`, `detallista`, `detective`, `etico`, `ex-usuario`, `fanatico`, `filosofo`, `gamer`, `guardian-marca`, `inversor`, `juez-final`, `nino`, `novato`, `pc-vieja`, `periodista`, `pesimista`, `por-que`, `pregunton`, `rival`, `sincero-cruel`, `sonador`, `streamer`, `tacano`, `terco`, `tramposo`, `usuario`, `zen`
 
@@ -107,7 +107,7 @@ See [agents](agents) for what each one does.
 
 ## Cost
 
-- Just being installed adds about 2,400 tokens to every session.
+- Just being installed adds about 2,500 tokens to every session.
 - Working with several agents uses considerably more tokens than working with one.
 
 ## Limits
