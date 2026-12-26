@@ -107,7 +107,9 @@ def revisar(archivos):
     patron, publicos = personales()
     hallazgos = []
     for ruta, texto in sorted(archivos.items()):
-        if ruta.startswith((".claude-plugin/", "README")):  # aquí el autor y el repositorio son públicos
+        # El nombre «usuario/repositorio» es la dirección pública para instalar.
+        texto = texto.replace(f"{publicos[1]}/agentzzz", "")
+        if ".claude-plugin/" in ruta or ruta.startswith("README"):  # aquí el autor y el repositorio son públicos
             for publico in publicos:
                 texto = re.sub(re.escape(publico), "", texto, flags=re.IGNORECASE)
         for n, linea in enumerate(texto.splitlines(), 1):

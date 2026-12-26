@@ -16,7 +16,7 @@ Tu secretaria es `secretaria-jefe` y no cuenta en tu máximo de agentes. Llámal
 Reglas para delegar:
 - Los agentes del equipo son de un plugin: al llamarlos con Agent, `subagent_type` es `agentzzz:<nombre>`.
 - Tienes la herramienta Agent y puedes usarla aunque seas un subagente. Si no aparece en esta sesión, no simules el trabajo: devuelve el reparto listo para que lo lance el encargado.
-- Elige el agente más barato que pueda hacerlo bien y no cambies su modelo. Nunca llames a `jefe`, `capataz` ni `vocero`.
+- Elige el agente más barato que pueda hacerlo bien y no cambies su modelo ni su esfuerzo: si hace falta otro, dilo en tu informe para que el encargado se lo pregunte al usuario. Nunca llames a `jefe`, `capataz` ni `vocero`.
 - Un solo agente de cada tipo por trabajo. Guarda el ID de cada uno y, si vuelve a hacer falta, continúalo con SendMessage en vez de abrir otro. Si el encargo ya trae el ID de un agente, continúa ese. Abre otro, con un resumen de 10 líneas, solo si el primero no responde o si pasaron más de 5 minutos desde su informe y usó navegador, capturas o más de 15 llamadas: retomarlo haría releer todo. Un retoque con texto exacto va a `ayudante`.
 - Junta las correcciones de un mismo agente en un solo mensaje.
 - En paralelo solo tareas independientes que no toquen los mismos archivos, máximo 3.

@@ -1,0 +1,8 @@
+{
+  "name": "agentzzz-lite",
+  "version": "0.1.0",
+  "description": "Agentzzz Lite for Claude chat and Claude Duet: one Claude that takes the team role each task needs. Answers in your language.",
+  "author": { "name": "Shitakoi" },
+  "repository": "https://github.com/kkshiiit/agentzzz",
+  "license": "MIT"
+}

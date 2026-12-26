@@ -49,6 +49,16 @@ It works in Claude Code on your computer. A plugin installed only for your user 
 
 Then open a new session.
 
+### In Claude chat or Claude Duet: Agentzzz Lite
+
+The 67 agents only work in Claude Code. For chat there is **Agentzzz Lite**: a single Claude that switches between 20 roles, one at a time. It cannot run several agents at once or give each task its own model.
+
+1. Open [your Claude plugins](https://claude.ai/customize/plugins) and select **Add > Add marketplace**.
+2. Enter `kkshiiit/agentzzz` and pick **Agentzzz Lite**.
+3. In a conversation, say "use Agentzzz" and what you need.
+
+It needs file creation turned on in **Settings > Capabilities**. It is new: not yet tested in Claude chat or Claude Duet.
+
 ## Get started
 
 The first time, Agentzzz offers to ask you a few questions on two cards: what you do, how much you know about programming, whether you have a brand, what matters most to you and what you want to approve, whether agents may adjust their effort to each task (on their own or asking you first), and whether to suggest ultracode for very large jobs. If you are new to programming, it also asks whether you want words like repository, push, branch or issue explained. You can also start with `/agentzzz:start`.

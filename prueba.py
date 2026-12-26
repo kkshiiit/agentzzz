@@ -78,10 +78,28 @@ for nombre in ("plugin", "marketplace"):
     datos = json.loads(archivos[f".claude-plugin/{nombre}.json"])
     comprobar(datos["name"] == "agentzzz", f"{nombre}.json: nombre")
 
+# Lite: una sola skill para el chat y Duet, sin nada que allí no exista.
+ruta = "lite/skills/agentzzz-lite/SKILL.md"
+texto = archivos.get(ruta, "")
+campos, cuerpo = cabecera(ruta, texto)
+comprobar(campos.get("name") == "agentzzz-lite", f"{ruta}: name")
+comprobar(0 < len(campos.get("description", "")) < 1024, f"{ruta}: description vacía o larga")
+papeles = re.findall(r"(?m)^- `([a-z-]+)`:", cuerpo)
+comprobar(15 <= len(papeles) <= 20 and set(papeles) <= set(nombres), f"{ruta}: papeles {papeles}")
+for prohibido in ("subagent_type", "~/.claude", "CLAUDE_PLUGIN_ROOT"):
+    comprobar(prohibido not in texto, f"{ruta}: menciona {prohibido}")
+comprobar(json.loads(archivos["lite/.claude-plugin/plugin.json"])["name"] == "agentzzz-lite", "lite/plugin.json: nombre")
+plugins = json.loads(archivos[".claude-plugin/marketplace.json"])["plugins"]
+comprobar("agentzzz-lite" in [p["name"] for p in plugins], "marketplace.json: falta agentzzz-lite")
+for p in plugins:
+    manifiesto = armar.RAIZ / p["source"] / ".claude-plugin" / "plugin.json"
+    comprobar(manifiesto.is_file() and json.loads(manifiesto.read_text(encoding="utf-8"))["name"] == p["name"],
+              f"marketplace.json: {p['name']} no apunta a su plugin")
+
 comprobar(armar.revisar({"x.md": "a" + "@" + "b.com"}), "el filtro de datos personales no detecta un correo")
 errores += armar.revisar(archivos)
 
 if errores:
     sys.exit("\n".join(errores))
 letras = sum(map(len, descripciones))
-print(f"OK: {len(nombres)} agentes, 2 skills. Descripciones: {letras} caracteres, unos {letras // 4} tokens.")
+print(f"OK: {len(nombres)} agentes, 2 skills y Lite. Descripciones: {letras} caracteres, unos {letras // 4} tokens.")

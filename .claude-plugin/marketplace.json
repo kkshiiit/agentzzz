@@ -7,6 +7,11 @@
       "name": "agentzzz",
       "source": "./",
       "description": "A team of agents that asks who you are first and adapts to the way you work. Answers in your language."
+    },
+    {
+      "name": "agentzzz-lite",
+      "source": "./lite",
+      "description": "For Claude chat and Claude Duet. One Claude that takes the team role each task needs."
     }
   ]
 }
