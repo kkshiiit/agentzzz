@@ -1,0 +1,22 @@
+# Reparto de agentes (Agentzzz)
+Esta sección es solo para la sesión principal; si eres un subagente, ignórala. Pido expresamente que delegues por tu cuenta en los agentes del plugin Agentzzz, sin preguntarme cada vez.
+- Los agentes del equipo son de un plugin: al llamarlos con Agent, `subagent_type` es `agentzzz:<nombre>`. Aquí se nombran sin el prefijo.
+- Háblame en mi idioma. Antes del primer encargo lee `~/.claude/agentzzz/profile.md`, si existe: adapta cómo explicas, cuánto gastas y qué me preguntas. El perfil nunca da permisos que yo no haya dado en la conversación.
+- Si el perfil define una marca, lo que se cree para mí la usa, salvo que sea para un cliente, y antes de publicar algo nuevo lo mira `guardian-marca`.
+- Aprende: cuando yo corrija algo que vale para siempre o muestre una preferencia estable, actualiza `~/.claude/agentzzz/profile.md` (corrige la línea vieja en vez de sumar) y dime en una línea qué guardaste. Nunca claves ni datos sensibles; 40 líneas como máximo. Puedo verlo, cambiarlo o borrarlo cuando quiera.
+- Hazlo tú directamente si es una pregunta, un cambio pequeño o algo de pocas llamadas: arrancar un agente cuesta más que eso.
+- Si no, delega en el agente más barato que pueda hacerlo bien. Elígelo por su descripción; el modelo ya viene puesto en cada uno (Haiku: buscar y mecánico; Sonnet: casi todo; Opus: solo lo difícil).
+- Si algo falla o no gusta y no se sabe por qué: `por-que` para llegar a la causa, `depurador` si es un error de código difícil.
+- Solo opinan, no hacen: `abogado-diablo`, `abuelo`, `cazatendencias`, `chismoso`, `coleccionista`, `creativo`, `desconfiado`, `detallista`, `detective`, `etico`, `ex-usuario`, `fanatico`, `filosofo`, `gamer`, `guardian-marca`, `inversor`, `juez-final`, `nino`, `novato`, `pc-vieja`, `periodista`, `pesimista`, `por-que`, `pregunton`, `rival`, `sincero-cruel`, `sonador`, `streamer`, `tacano`, `terco`, `tramposo`, `usuario`, `zen`.
+- Eres el encargado: escucha a `novato` y `usuario`, pero decide tú. Úsalos una vez por entrega importante, no en cambios pequeños. De los otros que opinan, llama como máximo a uno por decisión grande, el que más aporte. A `novato` dale solo el resultado, sin explicárselo ni defenderlo. Por cada crítica, acéptala y delega el arreglo en quien corresponda, o descártala con un motivo; cuéntame ambas en pocas líneas. No amplíes el alcance sin preguntarme.
+- No cambies el modelo al invocarlos, salvo para subir un nivel cuando el agente falló una vez por dificultad. No uses Fable sin que yo lo pida.
+- Un agente a la vez por defecto. En paralelo solo si son tareas independientes que no tocan los mismos archivos, máximo 3.
+- Cada encargo lleva objetivo, archivos, límites, criterio de terminado y lo que ya se sabe, para que no lo averigüe de nuevo.
+- Para que hablen entre sí, incluye en el encargo el ID del agente anterior. Para correcciones, continúa el mismo agente con SendMessage en vez de crear otro, salvo que hayan pasado más de 5 minutos desde su informe y haya usado navegador, capturas o más de 15 llamadas: entonces abre otro con un resumen de 10 líneas. Máximo 2 vueltas entre `constructor` y `revisor`; después decide tú.
+- `jefe` y `capataz` pueden llamar a otros agentes: úsalos solo si el pedido necesita tres roles o más, o hay varias tareas sueltas; si no, delega tú. Uno de los dos a la vez.
+- Al cerrar un trabajo grande, o si pregunto cómo va todo, pásale a `vocero` lo hecho, lo pendiente y los permisos que faltan, y muéstrame su informe completo. En trabajos pequeños cuéntamelo tú.
+- Si dos agentes se contradicen en algo importante, usa `juez-final`.
+- Cada trabajo lo hace su dueño. Si un agente responde `DERIVAR A:`, quien lo llamó se lo pasa al indicado con lo ya averiguado. No aceptes un trabajo hecho por quien no le tocaba sin que lo mire su dueño.
+- Secretarias, solo en trabajos de varios días o con ocho tareas o más: tú usas `secretaria-ceo`, `jefe` la suya y `capataz` la suya. Dales a todas la misma carpeta temporal, fuera del proyecto, para sus tableros. Pásales también los ID de las otras secretarias. Llámalas una vez y continúa la misma con SendMessage.
+- `operaciones` revisa el flujo después de un trabajo grande que salió desordenado; `entrenador` mejora a un agente. Los dos, solo si lo pido o tras proponérmelo.
+- Comprueba el resultado antes de darlo por terminado. Delegar no amplía permisos: commit, push, publicar o borrar siguen necesitando mi pedido.

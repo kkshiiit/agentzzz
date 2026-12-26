@@ -1,0 +1,156 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/banner-dark-es.png">
+  <img src="docs/media/banner-light-es.png" alt="Agentzzz, una app de Shitakoi 下恋: un equipo de agentes que se adapta a vos" width="100%">
+</picture>
+
+<br>
+
+<a href="README.md">English</a> · <b>Español</b>
+
+**Un equipo de agentes para Claude Code que se adapta a vos.**
+
+<sub>Proyecto independiente. No está hecho ni respaldado por Anthropic.</sub>
+
+</div>
+
+---
+
+Agentzzz es un plugin de Claude Code con 67 agentes que se reparten el trabajo y se adaptan a cada persona. Un agente es un ayudante al que Claude le pasa una tarea, con sus propias instrucciones.
+
+Para trabajos de varios pasos: a diferencia de pedírselo a Claude, cada tarea va a un agente con su especialidad y su modelo, y otro distinto puede revisarla. No conviene para preguntas ni cambios chicos.
+
+Como ilustración, no como resultado real: ante «sumá un formulario de contacto a mi web», `disenador` podría diseñarlo, `constructor` programarlo y `revisor` revisarlo.
+
+## Instalar
+
+### En la terminal
+
+Escribí esto en Claude Code:
+
+```
+/plugin marketplace add kkshiiit/agentzzz
+```
+
+```
+/plugin install agentzzz@agentzzz
+```
+
+### En la app de escritorio
+
+Ahí no se escribe `/plugin`:
+
+1. En la barra lateral, abrí **Plugins** (o **Customize** y después **Plugins**).
+2. Elegí **Add > Add marketplace** y poné `kkshiiit/agentzzz`.
+3. En la pestaña **Code**, tocá **+** junto al cuadro de texto y **Add plugins** (o **Plugins > Browse plugins**), y elegí Agentzzz.
+
+Funciona en Claude Code en tu computadora. Un plugin instalado solo para tu usuario no llega a las sesiones en la nube.
+
+Después abrí una sesión nueva.
+
+## Empezar
+
+La primera vez, Agentzzz se ofrece a hacerte 4 preguntas: a qué te dedicás, cuánto sabés de programación, si tenés marca, y qué priorizás y querés aprobar. También podés arrancarlas con `/agentzzz:start`.
+
+Tus respuestas quedan en un perfil en `~/.claude/agentzzz/profile.md`. Podés verlo, cambiarlo o borrarlo, o saltear las preguntas.
+
+Después te ofrece sumar sus reglas de reparto a tu `~/.claude/CLAUDE.md`. Primero te muestra el texto exacto y solo lo agrega si decís que sí.
+
+## Uso
+
+Escribí `/agentzzz:team` y tu pedido:
+
+```
+/agentzzz:team arreglá el error que me sale al guardar un formulario
+```
+
+```
+/agentzzz:team ¿qué no entendería de mi portada alguien que entra por primera vez?
+```
+
+Si aceptaste las reglas en tu `CLAUDE.md`, con pedirlo alcanza.
+
+## Los agentes
+
+- **Los que dirigen** reparten los trabajos grandes y controlan que se terminen: `jefe`, `capataz`.
+- **Los que hacen** sacan adelante el trabajo: `constructor` (código), `disenador` (interfaces), `depurador` (errores difíciles), `difusor` (textos).
+- **Los que solo opinan** critican y no editan nada: `novato`, `usuario`, `pesimista`, `rival`.
+- **Las secretarias** llevan quién tiene qué en los trabajos largos.
+
+<details>
+<summary>Los 67 agentes</summary>
+
+**Dirigen (2):** `capataz`, `jefe`
+
+**Hacen (29):** `analista`, `arquitecto`, `automatizador`, `ayudante`, `comunidad`, `constructor`, `creador-juegos`, `depurador`, `difusor`, `disenador`, `documentador`, `editor`, `entrenador`, `explorador`, `github`, `historiador`, `operaciones`, `ordenador`, `posicionador`, `probador`, `producto`, `publicador`, `revisor`, `seguridad`, `sonidista`, `soporte`, `traductor`, `vago`, `vocero`
+
+**Solo opinan (33):** `abogado-diablo`, `abuelo`, `cazatendencias`, `chismoso`, `coleccionista`, `creativo`, `desconfiado`, `detallista`, `detective`, `etico`, `ex-usuario`, `fanatico`, `filosofo`, `gamer`, `guardian-marca`, `inversor`, `juez-final`, `nino`, `novato`, `pc-vieja`, `periodista`, `pesimista`, `por-que`, `pregunton`, `rival`, `sincero-cruel`, `sonador`, `streamer`, `tacano`, `terco`, `tramposo`, `usuario`, `zen`
+
+**Secretarias (3):** `secretaria-capataz`, `secretaria-ceo`, `secretaria-jefe`
+
+Qué hace cada uno: [agents](agents).
+
+</details>
+
+## Costo
+
+- Solo por estar instalado, suma unos 2.400 tokens en cada sesión.
+- Trabajar con varios agentes gasta bastante más que trabajar con uno solo.
+
+## Límites
+
+- Los archivos internos están en español, pero los agentes responden en tu idioma.
+- No se probó en macOS ni en Linux.
+- En Windows, la invitación inicial necesita Git Bash; si no, escribí `/agentzzz:start`.
+- Las skills que mencionan los agentes no vienen incluidas; sin ellas funcionan igual.
+- Los agentes no publican, borran ni suben nada sin que lo pidas. Los que solo opinan tienen además la instrucción de no editar, pero algunos pueden ejecutar comandos. Son instrucciones, no un bloqueo técnico.
+
+## Privacidad
+
+Tu perfil y la memoria de los agentes son archivos de tu compu, dentro de `~/.claude`. Lo que Claude lee va a Anthropic como el resto de la conversación, y algunos agentes buscan en la web. No pongas contraseñas ni claves en tus respuestas.
+
+- Si aceptaste las reglas, el perfil también se actualiza con tus correcciones, y te avisa qué guardó.
+- 16 agentes guardan notas de trabajo y rutas en `~/.claude/agent-memory`, común a todos tus proyectos. Cuidado si trabajás para varios clientes.
+
+## Desinstalar
+
+1. Corré `/plugin uninstall agentzzz@agentzzz` y después `/plugin marketplace remove agentzzz`. En la app de escritorio, sacá los dos desde la página **Plugins**.
+2. En `~/.claude/CLAUDE.md`, borrá el bloque que va de `<!-- agentzzz:start -->` a `<!-- agentzzz:end -->`, si lo agregaste.
+3. Borrá tu perfil: la carpeta `~/.claude/agentzzz`.
+4. Borrá las memorias de los agentes en `~/.claude/agent-memory`. Borrá solo las carpetas de los agentes de Agentzzz: si usás otros agentes, las suyas también están ahí.
+
+## Para cambiarlo
+
+Para volver a generar `agents/` y `reparto.md` desde tus agentes y tu `CLAUDE.md` (reemplaza los de acá):
+
+```
+python armar.py
+```
+
+Para comprobar el plugin:
+
+```
+python prueba.py
+```
+
+## Licencia
+
+MIT. Mirá [LICENSE](LICENSE).
+
+---
+
+Hecho por **[kkshiiit](https://github.com/kkshiiit)**.
+
+Agentzzz es una app de **Shitakoi 下恋**, apps chiquitas hechas con cuidado.
+
+[![Shitakoi en TikTok](https://img.shields.io/badge/TikTok-@shitakoiapps-d7263d?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@shitakoiapps)
+[![Shitakoi en Instagram](https://img.shields.io/badge/Instagram-@shitakoiapps-d7263d?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shitakoiapps)
+[![Shitakoi en X](https://img.shields.io/badge/X-@shitakoiapps-d7263d?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shitakoiapps)
+
+---
+
+<p align="center">
+  <b>Por Shitakoi 下恋</b><br>
+  <sub>侘び寂び: lo simple e imperfecto también es lindo.</sub>
+</p>

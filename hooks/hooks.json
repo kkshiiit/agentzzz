@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -f \"$HOME/.claude/agentzzz/profile.md\" ] || echo 'Agentzzz is installed but has no profile yet. Before the very first task, invite the user once, in their language, to answer 4 quick questions with /agentzzz:start so the team adapts to them. If they decline, do the task and save a one-line profile saying they skipped it, so they are not asked again. Skip all this in non-interactive runs.'"
+          }
+        ]
+      }
+    ]
+  }
+}

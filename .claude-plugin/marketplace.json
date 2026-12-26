@@ -1,0 +1,12 @@
+{
+  "name": "agentzzz",
+  "description": "Agentzzz: a team of agents that adapts to you.",
+  "owner": { "name": "Shitakoi" },
+  "plugins": [
+    {
+      "name": "agentzzz",
+      "source": "./",
+      "description": "A team of agents that asks who you are first and adapts to the way you work. Answers in your language."
+    }
+  ]
+}
