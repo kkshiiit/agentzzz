@@ -57,7 +57,7 @@ The 69 agents only work in Claude Code. For chat there is **[Agentzzz Lite](http
 2. Enter `kkshiiit/Agentzzz-Lite` and pick **Agentzzz Lite**.
 3. In a conversation, say "use Agentzzz" and what you need.
 
-It needs file creation turned on in **Settings > Capabilities**. It is new: not yet tested in Claude chat or Claude Duet.
+It needs file creation turned on in **Settings > Capabilities**. It has been used in Claude chat; it has not been tested in Claude Duet yet.
 
 ## Get started
 
@@ -105,9 +105,48 @@ See [agents](agents) for what each one does.
 
 </details>
 
+## Apps, websites and documents
+
+`disenador` works with one guide per kind of screen, and `revisor`, `probador`, `detallista` and `difusor` use the same ones to review and write. The guides are in Spanish.
+
+| Guide | For |
+| --- | --- |
+| [pantalla](guias/pantalla.md) | Anything people look at or touch |
+| [android](guias/android.md) | Android apps and widgets, including web apps in an APK |
+| [ios](guias/ios.md) | iPhone and iPad |
+| [escritorio](guias/escritorio.md) | Windows, Mac and Linux programs |
+| [web](guias/web.md) | Websites and web apps |
+| [landing](guias/landing.md) | Landing pages, home pages and store listings |
+| [panel](guias/panel.md) | Dashboards, tables and charts |
+| [documento](guias/documento.md) | PDFs, spreadsheets and images to share |
+| [revision](guias/revision.md) | How to review, and which data to break things with |
+
+Each one ends with a checklist. They do not guarantee good design: they say what to look at.
+
+<details>
+<summary>Where they come from, and skills that go well with them</summary>
+
+They are written from scratch, with no copied text, using the official Android and Windows measurements and what these open skills teach, which is also where the Apple and accessibility rules come from. You do not need to install them; if you have them, `disenador` and `probador` use the ones they know.
+
+| Skill | Good for | License |
+| --- | --- | --- |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Designing and polishing screens | Apache 2.0 |
+| [Emil Kowalski](https://github.com/emilkowalski/skills) | Animation, and breaking a screen with hard data | MIT |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) and [Hallmark](https://github.com/Nutlope/hallmark) | Websites that do not look like templates | MIT |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Palettes and styles | MIT |
+| [Frontend design](https://github.com/anthropics/skills) | Web design with character | Apache 2.0 |
+| [Android skills](https://github.com/android/skills) | Android code, made by Google | Apache 2.0 |
+| [Platform design](https://github.com/ehmo/platform-design-skills) | Rules for each system | MIT |
+| [Web interface guidelines](https://github.com/vercel-labs/web-interface-guidelines) | Website details | MIT |
+| [Web quality](https://github.com/addyosmani/web-quality-skills) and [Agent skills](https://github.com/addyosmani/agent-skills) | Speed, accessibility and code | MIT |
+| [Marketing skills](https://github.com/coreyhaines31/marketingskills) | Landing pages | MIT |
+
+</details>
+
 ## Cost
 
 - Just being installed adds about 2,500 tokens to every session.
+- A design task reads two or three guides: 2,000 to 4,000 more tokens.
 - Working with several agents uses considerably more tokens than working with one.
 
 ## Limits

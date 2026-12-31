@@ -12,6 +12,8 @@ CAMPOS = {"name", "description", "model", "effort", "maxTurns", "autoCompactWind
 # Palabras entre comillas invertidas que no son agentes.
 NO_AGENTES = {"ayuda", "comprobada", "description", "effort", "gasto", "gh", "git", "hecha", "high", "low", "max", "pendiente", "trabada", "xhigh"}
 
+SUPERFICIES = {"android", "ios", "escritorio", "web", "landing", "panel", "documento"}
+
 errores = []
 
 
@@ -38,6 +40,15 @@ archivos = {p.relative_to(armar.RAIZ).as_posix(): p.read_text(encoding="utf-8")
             for p in armar.RAIZ.rglob("*")
             if p.is_file() and p.suffix in {".md", ".json", ".py"}}
 
+guias = {r.removeprefix("guias/"): t for r, t in archivos.items() if r.startswith("guias/")}
+comprobar({f"{s}.md" for s in SUPERFICIES | {"pantalla", "revision"}} == guias.keys(), "guias/: falta o sobra una guía")
+for nombre, texto in guias.items():
+    # Un agente las lee enteras en cada encargo: cortas, y con un final que se pueda comprobar.
+    comprobar(len(texto) < 6000, f"guias/{nombre}: {len(texto)} caracteres, el máximo es 6000")
+    comprobar(nombre == "revision.md" or texto.count("\n- [ ] ", texto.find("\n## Terminado\n")) >= 4,
+              f"guias/{nombre}: falta la lista «Terminado»")
+
+solo_opinan = armar.opinan(archivos["reparto.md"])
 nombres, descripciones = [], []
 agentes = {r: t for r, t in archivos.items() if r.startswith("agents/")}
 comprobar(agentes, "no hay agentes: ejecuta armar.py")
@@ -51,12 +62,17 @@ for ruta, texto in agentes.items():
     comprobar(campos.get("description") and campos.get("model"), f"{ruta}: falta description o model")
     comprobar(armar.IDIOMA in cuerpo, f"{ruta}: falta la regla de idioma")
     comprobar("No hagas commit, push" in cuerpo, f"{ruta}: falta la regla de permisos")
+    comprobar(("- Equipo: " in cuerpo) != (nombre in solo_opinan), f"{ruta}: la lista del equipo no corresponde a su grupo")
+    for guia in re.findall(r"`(?:[^`\s]*/)?([a-z]+\.md)`", cuerpo):
+        comprobar(guia in guias or guia == "profile.md", f"{ruta}: cita una guía que no existe: {guia}")
+    comprobar("/guias" not in cuerpo or "Read" in campos.get("tools", ""), f"{ruta}: cita guías y no puede leer")
     if "Agent" in [t.strip() for t in campos.get("tools", "").split(",")]:
         comprobar(armar.PREFIJO in cuerpo, f"{ruta}: llama a otros sin el prefijo")
 comprobar(len(nombres) == len(set(nombres)), "hay nombres repetidos")
+comprobar(solo_opinan <= set(nombres), f"el reparto nombra a quien no existe: {solo_opinan - set(nombres)}")
 
 for ruta, texto in archivos.items():
-    if not ruta.endswith(".md"):
+    if not ruta.endswith(".md") or ruta.startswith(("guias/", "docs/")):  # ahí nadie nombra agentes
         continue
     for linea in texto.splitlines():
         if not linea.startswith("Skill"):  # las líneas «Skill…» nombran skills, no agentes
@@ -90,4 +106,4 @@ errores += armar.revisar(archivos)
 if errores:
     sys.exit("\n".join(errores))
 letras = sum(map(len, descripciones))
-print(f"OK: {len(nombres)} agentes, 2 skills. Descripciones: {letras} caracteres, unos {letras // 4} tokens.")
+print(f"OK: {len(nombres)} agentes, 2 skills, {len(guias)} guías. Descripciones: {letras} caracteres, unos {letras // 4} tokens.")
