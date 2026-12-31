@@ -1,6 +1,6 @@
 # Cualquier pantalla
 
-Base para todo lo que se mira o se toca. Después sigue la guía de la superficie: `android.md`, `ios.md`, `escritorio.md`, `web.md`, `landing.md`, `panel.md` o `documento.md`.
+Base para todo lo que se mira o se toca. Después sigue la guía de la superficie: `android.md`, `ios.md`, `escritorio.md`, `web.md`, `landing.md`, `panel.md`, `documento.md` o `grafica.md`. En algo nuevo o en un rediseño, lee también `medidas.md`: los números de letra, color y espacio, y las señales de «esto lo hizo una IA».
 
 ## Antes de diseñar
 
@@ -9,7 +9,7 @@ Base para todo lo que se mira o se toca. Después sigue la guía de la superfici
 3. **Elige el modo**, porque lo que es bueno en uno estropea otro:
    - *Usar* (apps, paneles, ajustes): familiar, rápido y tranquilo. La pantalla desaparece detrás de la tarea.
    - *Convencer* (página de venta, portada): una idea fuerte, una prueba real y una acción.
-   - *Leer* (guías, artículos): letra cómoda, renglones de 60 a 75 letras, índice.
+   - *Leer* (guías, artículos): letra cómoda, renglones cortos, índice.
    - *Disfrutar* (juegos, portafolios): el contenido manda y puede sorprender.
 4. **Elige una sola cosa protagonista** por pantalla. Lo demás se calla.
 
@@ -51,12 +51,6 @@ Lo que se borra se puede deshacer. Pregunta antes solo si no hay vuelta atrás.
 
 Anima solo si explica algo: que respondió, de dónde salió, qué cambió. Lo que se usa cien veces por día no se anima. Entre 100 y 300 ms, arrancando rápido y frenando al final; la salida, algo más corta. Con «reducir movimiento» activado queda un fundido o nada.
 
-## Señales de plantilla
-
-Son lo que sale cuando nadie decidió. Valen si la marca o el pedido lo piden; si no, cámbialas: degradado violeta y azul; fondo crema con letra con remates y acento terracota; fondo casi negro con un neón; todo en tarjetas iguales, o tarjetas dentro de tarjetas; un rótulo en mayúsculas arriba de cada título; una palabra del título en otro color o en cursiva; emojis como íconos; numerar 01, 02, 03 lo que no es una secuencia; cifras, logos u opiniones inventados.
-
-Prueba: si cambias el nombre y la pantalla sirve igual para otro producto, falta una decisión propia.
-
 ## Terminado
 
 - [ ] La viste renderizada (no solo el código) en el tamaño más chico y en el más grande que soporta, en claro y en oscuro.
@@ -65,5 +59,5 @@ Prueba: si cambias el nombre y la pantalla sirve igual para otro producto, falta
 - [ ] Probaste los datos difíciles de `revision.md`.
 - [ ] Letra al doble de tamaño: nada se corta ni se encima.
 - [ ] Contraste medido, y foco visible con el teclado donde hay teclado.
-- [ ] Cumple la lista de su superficie.
+- [ ] Cumple la lista de su superficie y, si es algo nuevo o un rediseño, la de `medidas.md`.
 - [ ] Dijiste qué no pudiste comprobar y cómo comprobarlo.

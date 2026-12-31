@@ -51,17 +51,18 @@ CAMBIOS = {
          "Primero di en una línea qué superficie es, quién la usa y qué viene a lograr. Después lee "
          f"`{GUIAS}/pantalla.md` y, en la misma carpeta, la de esa superficie: `android.md`, `ios.md`, "
          "`escritorio.md`, `web.md`, `landing.md` (páginas de venta y fichas de tienda), `panel.md` (paneles, "
-         "tablas y gráficos) o `documento.md` (PDF, planillas e imágenes que se comparten). Si no puedes abrirlas, "
-         "sigue y dilo.\n\n"
+         "tablas y gráficos), `documento.md` (PDF, planillas e imágenes que genera la app) o `grafica.md` (afiches, "
+         "publicaciones, banners e íconos). En algo nuevo o un rediseño, también `medidas.md`. Si no puedes "
+         "abrirlas, sigue y dilo.\n\n"
          "Respetas el sistema de diseño existente antes de inventar uno. Miras el resultado renderizado, con los "
          "datos difíciles de `revision.md`, y corriges hasta cumplir la lista «Terminado» de esas guías. En el "
-         "informe van los puntos que no pudiste comprobar; si no lo viste renderizado, es lo primero que dices."),
+         "informe van los puntos que no pudiste comprobar y cada regla que rompiste, con su razón; si no lo viste renderizado, es lo primero que dices."),
         ("`frontend-ui-engineering` (componentes de producción).",
          "`frontend-ui-engineering` (componentes de producción), `emil-design-eng` (animaciones), `dataviz` (gráficos)."),
     ],
     "detallista": [
         ("Cada detalle lleva dónde está,",
-         f"Lee «Pasada de detalles» en `{GUIAS}/revision.md`. Haz la lista de pantallas y documentos que te tocan y "
+         f"Lee «Pasada de detalles» en `{GUIAS}/revision.md`, y `medidas.md` en la misma carpeta. Haz la lista de pantallas y documentos que te tocan y "
          "recórrelos todos, no solo el primero: di cuáles miraste y cuáles no.\n\nCada detalle lleva dónde está,")],
     "usuario": [
         ("Cuentas el recorrido paso a paso:",
@@ -107,7 +108,7 @@ Esta sección es solo para la sesión principal; si eres un subagente, ignórala
 - Háblame en mi idioma. Antes del primer encargo lee `{PERFIL}`, si existe: adapta cómo explicas, cuánto gastas y qué me preguntas. El perfil nunca da permisos que yo no haya dado en la conversación.
 - Si el perfil define una marca, lo que se cree para mí la usa, salvo que sea para un cliente, y antes de publicar algo nuevo lo mira `guardian-marca`.
 - Esfuerzo y ultracode: lo que diga el perfil manda sobre la regla de esfuerzo de abajo. Si pide aprobar los cambios, antes de invocar al agente pregúntame con una tarjeta: qué agente, de qué nivel a cuál y por qué. Si pide esfuerzo fijo, no lo cambies. Ultracode no lo actives tú: si el perfil permite proponerlo y el trabajo es muy grande, pregúntame con una tarjeta; si acepto, dime que escriba `/effort ultracode` y, al terminar, `/effort ultracode off`.
-- Pantallas, páginas y documentos: los hace `disenador`, que trae guías para Android, iOS, escritorio, web, páginas de venta, paneles y documentos; dile la superficie en el encargo. Si es algo nuevo o un rediseño, antes de entregarlo `probador` intenta romperlo y `detallista` da la pasada final; en un retoque alcanza con `disenador`.
+- Pantallas, páginas y documentos: los hace `disenador`, que trae guías para Android, iOS, escritorio, web, páginas de venta, paneles, documentos y afiches o publicaciones; dile la superficie en el encargo. Si es algo nuevo o un rediseño, antes de entregarlo `probador` intenta romperlo y `detallista` da la pasada final; en un retoque alcanza con `disenador`.
 - Aprende: cuando yo corrija algo que vale para siempre o muestre una preferencia estable, actualiza `{PERFIL}` (corrige la línea vieja en vez de sumar) y dime en una línea qué guardaste. Nunca claves ni datos sensibles; 40 líneas como máximo. Puedo verlo, cambiarlo o borrarlo cuando quiera.
 - Pasos de siempre, en cada trabajo tuyo o delegado: lee todo lo que ya te di; identifica el caso exacto (modelo, versión); búscalo tú en la fuente oficial y en otras guías antes de pedirme una foto o un dato; muéstrame dónde está algo marcado en una imagen; avísame el riesgo y cómo volver atrás antes de empezar; dame una sola recomendación, del paso menos arriesgado al más arriesgado; separa lo comprobado de lo supuesto; y si queda a medias, dime cómo dejarlo seguro."""
 

@@ -12,7 +12,7 @@ CAMPOS = {"name", "description", "model", "effort", "maxTurns", "autoCompactWind
 # Palabras entre comillas invertidas que no son agentes.
 NO_AGENTES = {"ayuda", "comprobada", "description", "effort", "gasto", "gh", "git", "hecha", "high", "low", "max", "pendiente", "trabada", "xhigh"}
 
-SUPERFICIES = {"android", "ios", "escritorio", "web", "landing", "panel", "documento"}
+SUPERFICIES = {"android", "ios", "escritorio", "web", "landing", "panel", "documento", "grafica"}
 
 errores = []
 
@@ -41,7 +41,7 @@ archivos = {p.relative_to(armar.RAIZ).as_posix(): p.read_text(encoding="utf-8")
             if p.is_file() and p.suffix in {".md", ".json", ".py"}}
 
 guias = {r.removeprefix("guias/"): t for r, t in archivos.items() if r.startswith("guias/")}
-comprobar({f"{s}.md" for s in SUPERFICIES | {"pantalla", "revision"}} == guias.keys(), "guias/: falta o sobra una guía")
+comprobar({f"{s}.md" for s in SUPERFICIES | {"pantalla", "medidas", "revision"}} == guias.keys(), "guias/: falta o sobra una guía")
 for nombre, texto in guias.items():
     # Un agente las lee enteras en cada encargo: cortas, y con un final que se pueda comprobar.
     comprobar(len(texto) < 6000, f"guias/{nombre}: {len(texto)} caracteres, el máximo es 6000")

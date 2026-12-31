@@ -17,7 +17,7 @@ Junta lo real: qué hace hoy, capturas verdaderas, precio, requisitos, opiniones
 
 Cada parte contesta la duda que dejó la anterior y trae una prueba. Suele alcanzar con: qué resuelve, cómo se ve usándolo, qué lo hace distinto, qué necesita, cuánto cuesta, qué pasa con mis datos y preguntas de verdad. Repite la acción donde la persona ya se decidió.
 
-No todas las secciones tienen la misma forma: alterna una imagen grande, una frase, una comparación, una lista. Tres tarjetas iguales con ícono es lo que hace todo el mundo.
+No todas las secciones tienen la misma forma: alterna una imagen grande, una frase, una comparación, una lista. Mira las señales de `medidas.md`: en estas páginas es donde más aparecen.
 
 ## Formularios
 

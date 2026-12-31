@@ -118,7 +118,9 @@ See [agents](agents) for what each one does.
 | [web](guias/web.md) | Websites and web apps |
 | [landing](guias/landing.md) | Landing pages, home pages and store listings |
 | [panel](guias/panel.md) | Dashboards, tables and charts |
-| [documento](guias/documento.md) | PDFs, spreadsheets and images to share |
+| [documento](guias/documento.md) | PDFs, spreadsheets and whatever the app exports |
+| [grafica](guias/grafica.md) | Posters, flyers, social posts, banners and icons |
+| [medidas](guias/medidas.md) | Numbers for type, color and spacing, and signs that "an AI made this" |
 | [revision](guias/revision.md) | How to review, and which data to break things with |
 
 Each one ends with a checklist. They do not guarantee good design: they say what to look at.
@@ -130,6 +132,7 @@ They are written from scratch, with no copied text, using the official Android a
 
 | Skill | Good for | License |
 | --- | --- | --- |
+| [Bleed](https://github.com/anomalyco/bleed) | A design editor an agent can drive. Much of "medidas" and "grafica" comes from its rules | MIT |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Designing and polishing screens | Apache 2.0 |
 | [Emil Kowalski](https://github.com/emilkowalski/skills) | Animation, and breaking a screen with hard data | MIT |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) and [Hallmark](https://github.com/Nutlope/hallmark) | Websites that do not look like templates | MIT |
@@ -146,7 +149,7 @@ They are written from scratch, with no copied text, using the official Android a
 ## Cost
 
 - Just being installed adds about 2,500 tokens to every session.
-- A design task reads two or three guides: 2,000 to 4,000 more tokens.
+- A design task reads three or four guides: 3,000 to 6,000 more tokens.
 - Working with several agents uses considerably more tokens than working with one.
 
 ## Limits

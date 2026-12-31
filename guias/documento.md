@@ -25,7 +25,9 @@ La prueba: lo recibe alguien que no usa la app, en el teléfono o impreso en bla
 - Una hoja de resumen primero, con el gráfico si ayuda, y el detalle después.
 - Si exportas CSV, ábrelo en la planilla del país: el separador y la coma decimal suelen romperse.
 
-## Imágenes para compartir
+## Imágenes que genera la app
+
+Para un afiche, una publicación o un ícono, usa `grafica.md`.
 
 - Se lee en la miniatura de un chat: pocas palabras, cifra grande, margen que aguante el recorte.
 - Al doble de resolución, y sin transparencia si va a un chat con fondo oscuro.

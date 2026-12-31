@@ -10,7 +10,7 @@
 
 Ponte en estos lugares, uno por vez: quien entra por primera vez; quien está apurado y con una sola mano; quien ve poco o usa la letra grande; quien tiene un equipo lento o mala señal; quien la usa todos los días y quiere atajos.
 
-Una revisión automática encuentra lo que se sale de la pantalla o mide poco. No ve textos pisados, montos partidos ni un logo viejo: **mira cada captura**, aunque diga cero fallos.
+Una revisión automática encuentra lo que se sale de la pantalla o mide poco. Suele pasar por alto textos pisados, montos partidos, un logo viejo o una letra que no cargó y dejó cuadrados en lugar de tildes: **mira cada captura**, aunque diga cero fallos o dé un puntaje alto.
 
 ## Datos difíciles
 
@@ -28,7 +28,7 @@ Creíbles, no «aaaa»: si el dato no puede pasar, nadie lo arregla.
 ## Pasada de detalles
 
 - Lo mismo con dos nombres, dos íconos o dos verbos. Tildes, mayúsculas, puntos finales, espacios dobles.
-- Alineación: bordes que casi coinciden, un ícono corrido de su texto, espacios fuera de la escala.
+- Letra, color, espacio y formas contra `medidas.md`: bordes que casi coinciden, un ícono corrido de su texto, espacios fuera de la escala.
 - Colores casi iguales, redondeos distintos, sombras de otra familia, un logo o un nombre viejo.
 - Texto cortado, encimado o con una palabra sola en el último renglón.
 - Versión, año y fechas que no coinciden entre la app, la web y la ficha.
